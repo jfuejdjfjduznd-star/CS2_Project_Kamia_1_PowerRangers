@@ -7,15 +7,10 @@ Team Power Rangers
 Team Members:
 
 Alejandro, Cejian James C.
-
 Bareng, Fender M.
-
 Gabe, Liam Miguel D.
-
 Mamaril, Justin Liam A.
-
 Quiamzon, Summer P.
-
 Weesit, Dayze Aiyne December D.
 
 Section: 8 - KAMIA
@@ -47,28 +42,16 @@ C. What specific data will we handle?
 
 Our application will store the following information:
 
-Data Field
+Data Field                Description
 
-Description
+contact_id          A unique number for each contact.
 
-contact_id
+full_name           Full name of the classmate.
 
-A unique number for each contact.
+phone_number        Classmate's phone number.
 
-full_name
+email_or_social     Classmate's email or social media account.
 
-Full name of the classmate.
-
-phone_number
-
-Classmate's phone number.
-
-email_or_social
-
-Classmate's email or social media account.
-
-birth_month
-
-Month of the classmate's birthday.
+birth_month         Month of the classmate's birthday.
 
 
