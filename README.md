@@ -5,10 +5,15 @@ Team Power Rangers
 Team Members:
 
 Alejandro, Cejian James C.
+
 Bareng, Fender M.
+
 Gabe, Liam Miguel D.
+
 Mamaril, Justin Liam A.
+
 Quiamzon, Summer P.
+
 Weesit, Dayze Aiyne December D.
 
 Section: 8 - KAMIA
@@ -40,16 +45,16 @@ These features help students keep their classmates' information organized and ea
 
 Our application will store the following information:
 
-Data Field                Description
+Data Field -      Description
 
-contact_id          A unique number for each contact.
+contact_id      -   A unique number for each contact.
 
-full_name           Full name of the classmate.
+full_name      -    Full name of the classmate.
 
-phone_number        Classmate's phone number.
+phone_number     -   Classmate's phone number.
 
-email_or_social     Classmate's email or social media account.
+email_or_social   -  Classmate's email or social media account.
 
-birth_month         Month of the classmate's birthday.
+birth_month      -   Month of the classmate's birthday.
 
 
