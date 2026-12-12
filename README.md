@@ -1,6 +1,4 @@
-
-
-  ContactMates: Classmate Contact Management System
+# ContactMates: Classmate Contact Management System
 
 Team Power Rangers
 
@@ -16,11 +14,11 @@ Weesit, Dayze Aiyne December D.
 Section: 8 - KAMIA
 Group: 1
 
-A. What problem are we trying to solve?
+# What problem are we trying to solve?
 
 Students sometimes have difficulty organizing and finding their classmates' contact information because it is saved in different places. ContactMates aims to solve this problem by providing one place where students can save, view, search, and manage their classmates' information. This makes finding and updating contact details easier and faster.
 
-B. What are our app's features?
+# What are our app's features?
 
 ContactMates will have the following features:
 
@@ -38,7 +36,7 @@ Birthday Summary – Count and organize birthdays by month.
 
 These features help students keep their classmates' information organized and easy to access. The application will save information in a JSON file so that records are not lost when the program closes.
 
-C. What specific data will we handle?
+# What specific data will we handle?
 
 Our application will store the following information:
 
